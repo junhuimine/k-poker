@@ -1,89 +1,199 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>K-Poker 개인정보처리방침</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 24px 16px;
-      color: #222;
-      line-height: 1.7;
-    }
-    h1 { font-size: 1.6rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 12px; }
-    h2 { font-size: 1.1rem; margin-top: 32px; color: #333; }
-    p, li { font-size: 0.95rem; color: #444; }
-    ul { padding-left: 20px; }
-    .updated { color: #888; font-size: 0.85rem; margin-bottom: 24px; }
-    a { color: #1a73e8; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One More Go 개인정보처리방침 · Privacy Policy</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:800px;margin:0 auto;padding:24px 16px 64px;color:#222;background:#fff;line-height:1.7}
+h1{font-size:1.6rem;border-bottom:2px solid #ddd;padding-bottom:12px}
+h2{font-size:1.15rem;margin-top:32px}
+p,li{font-size:.97rem}
+ul,ol{padding-left:22px}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top}
+th,td{overflow-wrap:anywhere}
+th{background:#f4f4f4}
+@media(max-width:360px){th,td{padding:6px}table{font-size:.85rem}}
+a{color:#0b57d0}
+nav a{display:inline-block;padding:10px 12px 10px 0}
+.date{color:#595959;font-size:.88rem}
+hr{margin:48px 0;border:0;border-top:1px solid #ddd}
+</style>
 </head>
 <body>
-  <h1>K-Poker 개인정보처리방침</h1>
-  <p class="updated">최종 업데이트: 2026년 4월 1일</p>
+<nav aria-label="목차 · Contents"><a href="#ko">한국어</a> <a href="#en" lang="en">English</a> <a href="#delete">데이터 삭제 요청</a> <a href="#delete-en" lang="en">Request data deletion</a></nav>
 
-  <p>
-    K-Poker (이하 "앱")는 H2TechJun (이하 "개발자")이 개발한 화투 카드 로그라이크 게임입니다.
-    본 방침은 앱 이용 과정에서 수집되는 정보와 그 처리 방식을 안내합니다.
-  </p>
+<main>
+<section id="ko" lang="ko">
+<h1>One More Go 개인정보처리방침</h1>
+<p class="date">최종 업데이트: 2026년 12월 25일 (이전: 2026년 4월 1일)</p>
+<p>One More Go(이전 이름 K-Poker, 이하 「앱」)는 에이치투테크(H2TechJun, 이하 「개발자」)가 만든 화투 카드 로그라이크 게임입니다. 이 방침은 앱이 어떤 정보를 왜 다루고, 얼마나 보관하며, 어떻게 지울 수 있는지 설명합니다. 계정을 만들거나 로그인하지 않고 이용할 수 있습니다.</p>
 
-  <h2>1. 수집하는 정보</h2>
-  <p>앱은 다음 정보를 수집할 수 있습니다:</p>
-  <ul>
-    <li><strong>광고 식별자 (광고 ID)</strong>: Google AdMob을 통한 맞춤 광고 제공 목적</li>
-    <li><strong>기기 정보</strong>: 기기 모델, OS 버전, 앱 버전 (광고 최적화 및 오류 분석 목적)</li>
-    <li><strong>게임 진행 데이터</strong>: 점수, 스테이지 진행 상황 (기기 내 로컬 저장, 외부 전송 없음)</li>
-  </ul>
+<h2>1. 처리하는 개인정보</h2>
+<h3>개발자 서버로 보내는 정보</h3>
+<table>
+<tr><th scope="col">정보</th><th scope="col">언제</th><th scope="col">쓰는 곳</th></tr>
+<tr><td>닉네임 (처음에는 「타짜_1234」처럼 자동으로 정해지며, 직접 바꿀 수 있음)</td><td>랭킹 점수를 보낼 때, 온라인 대국 방을 만들거나 들어갈 때</td><td>랭킹, 열린 방 목록, 대국 상대 화면에 표시</td></tr>
+<tr><td>무작위 식별자 (앱이 기기에서 만든 임의의 값. 서버의 새 기록에는 이 값을 변환한 ID만 저장)</td><td>시작 화면이나 온라인 로비를 열 때, 점수를 보낼 때, 온라인 대국을 할 때</td><td>내 점수와 내 방을 구분하고 다른 사람의 도용을 막음</td></tr>
+<tr><td>점수, 도달한 스테이지, 게임 모드</td><td>로그라이크 모드나 오늘의 판이 끝나면 자동으로 (끄는 설정은 없음)</td><td>랭킹</td></tr>
+<tr><td>대국 진행 기록 (방 코드, 시각, 낸 패, 선택, 이모트, 승패, 접속 상태)</td><td>온라인 대국 중</td><td>상대와 같은 판을 이어 가고 승패를 정함</td></tr>
+<tr><td>IP 주소를 알아볼 수 없게 변환한 값 (요청 제한용 기록에는 원래 주소를 저장하지 않음)</td><td>위 기능을 쓸 때</td><td>지나치게 잦은 요청 차단</td></tr>
+</table>
+<p>랭킹 기록(닉네임, 점수, 스테이지, 게임 모드, 기록 시각, 기기를 구분하는 변환된 ID)과 열린 방의 닉네임·방 코드는 <strong>다른 사람이 볼 수 있습니다.</strong> 닉네임에 실명이나 연락처를 쓰지 마세요.</p>
 
-  <h2>2. 정보 수집 방법</h2>
-  <ul>
-    <li>Google AdMob SDK를 통해 자동 수집됩니다.</li>
-    <li>게임 진행 데이터는 기기 내 SharedPreferences에만 저장됩니다.</li>
-  </ul>
+<h3>광고 서비스(Google AdMob)가 수집하는 정보</h3>
+<ul>
+<li>광고 ID 등 기기 식별자</li>
+<li>IP 주소로 추정한 대략적인 위치</li>
+<li>앱 실행, 광고 조회 등 앱 상호작용</li>
+<li>비정상 종료 로그와 진단 정보</li>
+</ul>
+<p>Google은 이 정보를 광고 제공, 분석, 부정 이용 방지에 사용합니다. 광고 제거를 구독 중이어도 광고 서비스는 실행되므로 위 정보가 수집될 수 있습니다. 앱은 GPS 등 정확한 위치를 요청하지 않습니다.</p>
 
-  <h2>3. 정보 이용 목적</h2>
-  <ul>
-    <li>앱 내 광고 표시 (배너 광고, 보상형 광고)</li>
-    <li>광고 성과 분석 및 최적화</li>
-  </ul>
+<h3>결제</h3>
+<p>광고 제거 구독은 Google Play가 결제를 처리합니다. 앱은 구독 상태를 Google Play에서 확인하며, 카드 번호 같은 결제 정보는 개발자에게 전달되지 않습니다.</p>
 
-  <h2>4. 제3자 공유</h2>
-  <p>
-    개발자는 수집된 정보를 직접 저장하거나 판매하지 않습니다.
-    광고 서비스 제공을 위해 Google AdMob과 정보가 공유될 수 있으며,
-    Google의 개인정보처리방침이 적용됩니다:
-    <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>
-  </p>
+<h3>문의와 삭제 요청</h3>
+<p>메일을 보내시면 이메일 주소와 메일 내용을 받습니다. 답변과 처리 확인에만 쓰고, 확인이 끝나면 지웁니다.</p>
 
-  <h2>5. 아동 개인정보 보호</h2>
-  <p>
-    본 앱은 만 13세 미만 아동을 대상으로 하지 않습니다.
-    만 13세 미만 사용자의 개인정보를 의도적으로 수집하지 않습니다.
-  </p>
+<h3>기기에만 저장하는 정보</h3>
+<p>게임 진행 상황, 설정, 전적은 기기에 저장되며 앱을 삭제하면 함께 지워집니다.</p>
 
-  <h2>6. 광고 ID 재설정 및 거부</h2>
-  <p>
-    Android 기기의 <strong>설정 → Google → 광고</strong> 메뉴에서
-    광고 ID를 재설정하거나 맞춤 광고를 거부할 수 있습니다.
-  </p>
+<h3>공유할 때</h3>
+<p>초대나 전적 공유를 누르면 닉네임, 방 코드, 점수 등이 담긴 글이나 이미지를 클립보드에 복사하고, 이용자가 고른 앱으로 보냅니다. 클립보드는 붙여넣기 버튼을 누를 때만 읽습니다.</p>
 
-  <h2>7. 문의</h2>
-  <p>
-    개인정보 관련 문의사항은 아래 이메일로 연락해 주세요:<br>
-    <a href="mailto:h2techjun@gmail.com">h2techjun@gmail.com</a>
-  </p>
+<h2>2. 처리를 맡기거나 정보를 받는 곳</h2>
+<ul>
+<li><strong>Supabase</strong> (처리 위탁) — 랭킹과 온라인 대국 서버 운영, 업데이트 확인 (데이터베이스 위치: 대한민국 서울). 온라인 기능을 쓰지 않아도 앱을 열면 서버에 접속하며, 이때 IP 주소가 Supabase에 전달되어 접속 기록에 일정 기간 남을 수 있습니다. <a href="https://supabase.com/privacy">Supabase 개인정보처리방침</a></li>
+<li><strong>Google AdMob · Google Play</strong> (미국 Google LLC) — 광고와 결제. <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
+<li><strong>GitHub Pages</strong> (미국 GitHub, Inc.) — 이벤트 안내 파일 제공. 파일을 받을 때 IP 주소가 GitHub에 전달됩니다. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a></li>
+</ul>
+<p><strong>국외 이전:</strong> 위 서비스를 이용하는 과정에서 해당 정보가 앱을 쓰는 동안 네트워크를 통해 미국 등 각 회사의 서버가 있는 나라로 전송될 수 있으며, 각 회사의 방침에 정한 기간 동안 보관됩니다. 전송을 원하지 않으면 앱 이용을 멈추고 삭제해 주세요. 광고에 쓰이는 정보는 6번의 방법으로 줄일 수 있습니다.</p>
+<p>개발자는 개인정보를 판매하지 않습니다.</p>
 
-  <h2>8. 방침 변경</h2>
-  <p>
-    본 방침이 변경될 경우 이 페이지에 업데이트된 내용을 게시합니다.
-  </p>
+<h2>3. 보관 기간</h2>
+<ul>
+<li>닉네임, 식별자, 랭킹 점수, 대국 기록: 랭킹과 온라인 대국을 운영하는 동안 보관하며, 삭제를 요청하면 지웁니다.</li>
+<li>IP 주소를 변환한 값: 요청 차단에만 쓰며, 하루가 지난 기록은 이후 요청을 처리하면서 순차적으로 지웁니다.</li>
+<li>서버 제공사(Supabase)의 접속 기록: Supabase의 방침에 따라 보관됩니다.</li>
+<li>AdMob이 수집한 정보: Google의 방침에 따라 보관됩니다.</li>
+</ul>
+<p>보관할 이유가 없어지거나 삭제 요청이 확인되면 서버 데이터베이스에서 해당 기록을 지체 없이 삭제합니다.</p>
 
-  <hr style="margin-top:40px; border:none; border-top:1px solid #e0e0e0;">
-  <p style="font-size:0.8rem; color:#999; text-align:center;">
-    © 2026 H2TechJun. All rights reserved.
-  </p>
+<h2>4. 안전하게 다루는 방법</h2>
+<ul>
+<li>앱과 서버 사이의 통신은 HTTPS로 암호화합니다.</li>
+<li>서버의 새 기록에는 식별자의 원래 값 대신 되돌릴 수 없게 변환한 ID를 저장합니다. 2026년 12월 23일까지 만들어진 온라인 대국 기록에는 앱이 만든 이전 방식의 임의 ID가 남아 있을 수 있으며, 삭제 요청 때 함께 지웁니다.</li>
+<li>점수와 대국 기록은 앱의 정해진 절차로만 저장되며, 본인 기기의 식별자가 맞아야 바꿀 수 있습니다.</li>
+</ul>
+
+<h2 id="delete">5. 데이터 삭제 요청 (One More Go)</h2>
+<ol>
+<li><a href="mailto:h2techjun@gmail.com?subject=One%20More%20Go%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">h2techjun@gmail.com</a>으로 「One More Go 데이터 삭제 요청」이라는 제목의 메일을 보냅니다.</li>
+<li>앱에서 쓰는 닉네임과 함께 랭킹에 올라간 점수와 날짜, 또는 온라인 대국을 한 날짜·시각과 상대 닉네임을 적습니다. 본인 기록을 찾는 데 쓰며, 확인이 어려우면 추가로 여쭙습니다.</li>
+<li>확인되면 서버에 있는 닉네임, 식별자, 랭킹 점수, 대국 기록을 지우고 답장을 드립니다.</li>
+</ol>
+<p>IP 주소를 변환한 값, 서버 제공사의 접속 기록, Google이 보관하는 광고·결제 정보는 삭제 뒤에도 3번의 기간 동안 남을 수 있습니다. 지운 뒤에도 앱에서 다시 게임을 하면 새 점수가 등록됩니다. 기기에 저장된 정보는 앱을 삭제하면 지워집니다.</p>
+
+<h2>6. 광고 선택</h2>
+<ul>
+<li>Android 기기 설정의 Google &gt; 광고 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+<li>유럽 경제 지역, 영국, 스위스에서는 동의가 필요할 때(보통 앱을 처음 열 때) 광고 동의 창을 띄웁니다. 나중에 앱 설정의 「광고 개인정보 설정」에서 바꿀 수 있습니다.</li>
+</ul>
+
+<h2>7. 이용 대상</h2>
+<p>앱은 만 18세 이상을 대상으로 하며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>8. 문의와 변경</h2>
+<p>개인정보에 관한 문의와 열람, 정정, 삭제, 처리 정지 요청은 개인정보 보호 담당(에이치투테크 앱 운영)인 <a href="mailto:h2techjun@gmail.com">h2techjun@gmail.com</a>으로 보내 주세요. 대리인을 통해서도 요청할 수 있습니다. 방침이 바뀌면 이 페이지에 바뀐 내용과 날짜를 올립니다.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>One More Go Privacy Policy</h1>
+<p class="date">Last updated: December 25, 2026 (previous version: April 1, 2026)</p>
+<p>One More Go (formerly K-Poker, the "App") is a Hwatu card roguelike made by H2TechJun (the "Developer"). This policy explains what information the App handles, why, how long it is kept, and how to have it deleted. The App has no accounts or sign-in.</p>
+
+<h2>1. Information we handle</h2>
+<h3>Sent to the Developer's server</h3>
+<table>
+<tr><th scope="col">Information</th><th scope="col">When</th><th scope="col">Purpose</th></tr>
+<tr><td>Nickname (assigned automatically at first, such as "Tazza_1234"; you can change it)</td><td>When a leaderboard score is sent, and when you create or join an online room</td><td>Shown on the leaderboard, in the list of open rooms, and to your opponent</td></tr>
+<tr><td>Random identifier (a random value created on your device; new server records store only an ID derived from it)</td><td>When you open the title screen or online lobby, when a score is sent, and during online play</td><td>Identifies your scores and rooms and prevents impersonation</td></tr>
+<tr><td>Score, stage reached, and game mode</td><td>Automatically, when a roguelike run or Daily Deal ends (there is no setting to turn this off)</td><td>Leaderboard</td></tr>
+<tr><td>Match records (room code, timestamps, cards played, choices, emotes, result, connection status)</td><td>During online matches</td><td>Keeps both players on the same game and decides the result</td></tr>
+<tr><td>A value derived from your IP address (the request-limit record does not store the original address)</td><td>When you use the features above</td><td>Blocks excessive requests</td></tr>
+</table>
+<p>Leaderboard entries (nickname, score, stage, game mode, time recorded, and derived ID) and the nickname and code of an open room are <strong>visible to others.</strong> Do not use your real name or contact details as a nickname.</p>
+
+<h3>Collected by the ad service (Google AdMob)</h3>
+<ul>
+<li>Device identifiers such as the advertising ID</li>
+<li>Approximate location estimated from your IP address</li>
+<li>App interactions such as app launches and ad views</li>
+<li>Crash logs and diagnostics</li>
+</ul>
+<p>Google uses this information for advertising, analytics, and fraud prevention. The ad service still runs, and may collect this information, even if you subscribe to ad removal. The App does not request precise location such as GPS.</p>
+
+<h3>Payments</h3>
+<p>Google Play processes payment for the ad-removal subscription. The App checks your subscription status with Google Play. Payment details such as card numbers are not passed to the Developer.</p>
+
+<h3>Questions and deletion requests</h3>
+<p>If you email us, we receive your email address and message. We use them only to reply and confirm the request, and delete them once that is done.</p>
+
+<h3>Stored only on your device</h3>
+<p>Game progress, settings, and match statistics are stored on your device and are removed when you uninstall the App.</p>
+
+<h3>When you share</h3>
+<p>When you share an invite or a result, text or images containing details such as your nickname, room code, or score are copied to the clipboard and sent to the app you choose. The App reads the clipboard only when you tap a paste button.</p>
+
+<h2>2. Service providers and recipients</h2>
+<ul>
+<li><strong>Supabase</strong> (processor) — runs the leaderboard, online matches, and update checks (database location: Seoul, South Korea). The App connects to this server when you open it, even if you do not use online features. Your IP address is sent to Supabase and may remain in its access logs for a limited time. <a href="https://supabase.com/privacy">Supabase privacy policy</a></li>
+<li><strong>Google AdMob and Google Play</strong> (Google LLC, United States) — advertising and payments. <a href="https://policies.google.com/privacy">Google privacy policy</a></li>
+<li><strong>GitHub Pages</strong> (GitHub, Inc., United States) — hosts the event notice file. Your IP address is sent to GitHub when the App downloads it. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy policy</a></li>
+</ul>
+<p><strong>International transfers:</strong> While you use the App, information handled by these services may be sent over the network to the United States and other countries where each company has servers, and is kept for the period set in each company's policy. If you do not want this, stop using the App and uninstall it. Section 6 explains how to limit advertising data.</p>
+<p>The Developer does not sell personal information.</p>
+
+<h2>3. How long we keep it</h2>
+<ul>
+<li>Nickname, identifier, leaderboard scores, and match records: kept while the leaderboard and online matches are in operation, and deleted when you ask.</li>
+<li>The value derived from your IP address: used only to block excessive requests. Records older than one day are cleared progressively as later requests are processed.</li>
+<li>Access logs of our server provider (Supabase): kept under Supabase's own policy.</li>
+<li>Information collected by AdMob: kept under Google's own policy.</li>
+</ul>
+<p>When there is no longer a reason to keep a record, or a deletion request is confirmed, we delete it from the server database without undue delay.</p>
+
+<h2>4. How we protect it</h2>
+<ul>
+<li>Traffic between the App and the server is encrypted with HTTPS.</li>
+<li>New server records store an irreversibly derived ID instead of the original identifier. Online match records created up to December 23, 2026 may still contain a random ID in the earlier format, which we also delete on request.</li>
+<li>Scores and match records can be saved only through the App's own process, and can be changed only with the matching identifier from your device.</li>
+</ul>
+
+<h2 id="delete-en">5. Request data deletion (One More Go)</h2>
+<ol>
+<li>Email <a href="mailto:h2techjun@gmail.com?subject=One%20More%20Go%20data%20deletion%20request">h2techjun@gmail.com</a> with the subject "One More Go data deletion request".</li>
+<li>Include your in-app nickname and either your leaderboard score and its date, or the date and time of an online match and your opponent's nickname. We use these to find your records and may ask for more if we cannot confirm them.</li>
+<li>Once confirmed, we delete the nickname, identifier, leaderboard scores, and match records on our server and reply to you.</li>
+</ol>
+<p>The value derived from your IP address, our server provider's access logs, and advertising and payment information held by Google may remain after deletion for the periods described in section 3. If you play again after deletion, new scores will be registered. Information stored on your device is removed when you uninstall the App.</p>
+
+<h2>6. Ad choices</h2>
+<ul>
+<li>In your Android settings, open Google &gt; Ads to reset or delete your advertising ID.</li>
+<li>In the European Economic Area, the United Kingdom, and Switzerland, the App asks for ad consent when required (usually when you first open it). You can change your choice later under "Ad privacy settings" in the App's settings.</li>
+</ul>
+
+<h2>7. Intended audience</h2>
+<p>The App is intended for people aged 18 and over. We do not knowingly collect personal information from children.</p>
+
+<h2>8. Contact and changes</h2>
+<p>For privacy questions, or to ask to access, correct, delete, or stop the processing of your information, contact the privacy team (H2TechJun, App Operations) at <a href="mailto:h2techjun@gmail.com">h2techjun@gmail.com</a>. An authorized representative may also make a request for you. If this policy changes, we will post the changes and the date on this page.</p>
+</section>
+</main>
 </body>
 </html>
