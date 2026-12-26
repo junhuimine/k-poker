@@ -27,7 +27,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <main>
 <section id="ko" lang="ko">
 <h1>One More Go 개인정보처리방침</h1>
-<p class="date">최종 업데이트: 2026년 12월 25일 (이전: 2026년 4월 1일)</p>
+<p class="date">최종 업데이트 및 시행: 2026년 12월 26일 (이전: 2026년 12월 25일)</p>
 <p>One More Go(이전 이름 K-Poker, 이하 「앱」)는 에이치투테크(H2TechJun, 이하 「개발자」)가 만든 화투 카드 로그라이크 게임입니다. 이 방침은 앱이 어떤 정보를 왜 다루고, 얼마나 보관하며, 어떻게 지울 수 있는지 설명합니다. 계정을 만들거나 로그인하지 않고 이용할 수 있습니다.</p>
 
 <h2>1. 처리하는 개인정보</h2>
@@ -38,6 +38,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <tr><td>무작위 식별자 (앱이 기기에서 만든 임의의 값. 서버의 새 기록에는 이 값을 변환한 ID만 저장)</td><td>시작 화면이나 온라인 로비를 열 때, 점수를 보낼 때, 온라인 대국을 할 때</td><td>내 점수와 내 방을 구분하고 다른 사람의 도용을 막음</td></tr>
 <tr><td>점수, 도달한 스테이지, 게임 모드</td><td>로그라이크 모드나 오늘의 판이 끝나면 자동으로 (끄는 설정은 없음)</td><td>랭킹</td></tr>
 <tr><td>대국 진행 기록 (방 코드, 시각, 낸 패, 선택, 이모트, 승패, 접속 상태)</td><td>온라인 대국 중</td><td>상대와 같은 판을 이어 가고 승패를 정함</td></tr>
+<tr><td>신고 내용 (신고한 상대의 닉네임, 사유, 방 코드, 신고한 사람의 변환된 ID, 시각)</td><td>온라인에서 상대를 신고할 때</td><td>부적절한 닉네임과 행동을 확인하고 조치함. 다른 이용자에게 공개하지 않음</td></tr>
 <tr><td>IP 주소를 알아볼 수 없게 변환한 값 (요청 제한용 기록에는 원래 주소를 저장하지 않음)</td><td>위 기능을 쓸 때</td><td>지나치게 잦은 요청 차단</td></tr>
 </table>
 <p>랭킹 기록(닉네임, 점수, 스테이지, 게임 모드, 기록 시각, 기기를 구분하는 변환된 ID)과 열린 방의 닉네임·방 코드는 <strong>다른 사람이 볼 수 있습니다.</strong> 닉네임에 실명이나 연락처를 쓰지 마세요.</p>
@@ -58,10 +59,10 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <p>메일을 보내시면 이메일 주소와 메일 내용을 받습니다. 답변과 처리 확인에만 쓰고, 확인이 끝나면 지웁니다.</p>
 
 <h3>기기에만 저장하는 정보</h3>
-<p>게임 진행 상황, 설정, 전적은 기기에 저장되며 앱을 삭제하면 함께 지워집니다.</p>
+<p>게임 진행 상황, 설정, 전적, 차단한 상대 목록은 기기에 저장되며 앱을 삭제하면 함께 지워집니다.</p>
 
 <h3>공유할 때</h3>
-<p>초대나 전적 공유를 누르면 닉네임, 방 코드, 점수 등이 담긴 글이나 이미지를 클립보드에 복사하고, 이용자가 고른 앱으로 보냅니다. 클립보드는 붙여넣기 버튼을 누를 때만 읽습니다.</p>
+<p>초대나 전적 공유를 누르면 닉네임, 방 코드, 점수 등이 담긴 글이나 이미지를 클립보드에 복사하고, 이용자가 고른 앱으로 보냅니다. 함께 보내는 도전 링크 주소에는 닉네임을 넣지 않습니다. 클립보드는 붙여넣기 버튼을 누를 때만 읽습니다.</p>
 
 <h2>2. 처리를 맡기거나 정보를 받는 곳</h2>
 <ul>
@@ -74,7 +75,8 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 
 <h2>3. 보관 기간</h2>
 <ul>
-<li>닉네임, 식별자, 랭킹 점수, 대국 기록: 랭킹과 온라인 대국을 운영하는 동안 보관하며, 삭제를 요청하면 지웁니다.</li>
+<li>닉네임, 식별자, 랭킹 점수, 대국 기록: 랭킹과 온라인 대국을 운영하는 동안 보관하며, 앱에서 직접 삭제하거나 삭제를 요청하면 지웁니다.</li>
+<li>신고 내용: 180일이 지나면 이후 신고를 처리하면서 지웁니다.</li>
 <li>IP 주소를 변환한 값: 요청 차단에만 쓰며, 하루가 지난 기록은 이후 요청을 처리하면서 순차적으로 지웁니다.</li>
 <li>서버 제공사(Supabase)의 접속 기록: Supabase의 방침에 따라 보관됩니다.</li>
 <li>AdMob이 수집한 정보: Google의 방침에 따라 보관됩니다.</li>
@@ -89,6 +91,10 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 </ul>
 
 <h2 id="delete">5. 데이터 삭제 요청 (One More Go)</h2>
+<h3>앱에서 바로 삭제</h3>
+<p>앱의 <strong>「설정 → 내 온라인 기록 삭제」</strong>를 누르면 이 기기의 식별자로 올린 랭킹 기록이 서버에서 즉시 삭제되고, 온라인 방 기록에서는 닉네임과 식별자가 지워집니다. 대기 중인 방은 닫히고 진행 중인 대국은 상대의 승리로 끝납니다.</p>
+<h3>이메일로 요청</h3>
+<p>앱을 이미 지웠거나 기기를 바꿨다면 메일로 요청해 주세요.</p>
 <ol>
 <li><a href="mailto:jsahn@seolbitong.com?subject=One%20More%20Go%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">jsahn@seolbitong.com</a>으로 「One More Go 데이터 삭제 요청」이라는 제목의 메일을 보냅니다.</li>
 <li>앱에서 쓰는 닉네임과 함께 랭킹에 올라간 점수와 날짜, 또는 온라인 대국을 한 날짜·시각과 상대 닉네임을 적습니다. 본인 기록을 찾는 데 쓰며, 확인이 어려우면 추가로 여쭙습니다.</li>
@@ -113,7 +119,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 
 <section id="en" lang="en">
 <h1>One More Go Privacy Policy</h1>
-<p class="date">Last updated: December 25, 2026 (previous version: April 1, 2026)</p>
+<p class="date">Last updated and effective: December 26, 2026 (previous version: December 25, 2026)</p>
 <p>One More Go (formerly K-Poker, the "App") is a Hwatu card roguelike made by H2TechJun (the "Developer"). This policy explains what information the App handles, why, how long it is kept, and how to have it deleted. The App has no accounts or sign-in.</p>
 
 <h2>1. Information we handle</h2>
@@ -124,6 +130,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <tr><td>Random identifier (a random value created on your device; new server records store only an ID derived from it)</td><td>When you open the title screen or online lobby, when a score is sent, and during online play</td><td>Identifies your scores and rooms and prevents impersonation</td></tr>
 <tr><td>Score, stage reached, and game mode</td><td>Automatically, when a roguelike run or Daily Deal ends (there is no setting to turn this off)</td><td>Leaderboard</td></tr>
 <tr><td>Match records (room code, timestamps, cards played, choices, emotes, result, connection status)</td><td>During online matches</td><td>Keeps both players on the same game and decides the result</td></tr>
+<tr><td>Reports (the reported nickname, reason, room code, the reporter's derived ID, and time)</td><td>When you report another player online</td><td>Used to review and act on inappropriate nicknames or behavior; not shown to other users</td></tr>
 <tr><td>A value derived from your IP address (the request-limit record does not store the original address)</td><td>When you use the features above</td><td>Blocks excessive requests</td></tr>
 </table>
 <p>Leaderboard entries (nickname, score, stage, game mode, time recorded, and derived ID) and the nickname and code of an open room are <strong>visible to others.</strong> Do not use your real name or contact details as a nickname.</p>
@@ -144,10 +151,10 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <p>If you email us, we receive your email address and message. We use them only to reply and confirm the request, and delete them once that is done.</p>
 
 <h3>Stored only on your device</h3>
-<p>Game progress, settings, and match statistics are stored on your device and are removed when you uninstall the App.</p>
+<p>Game progress, settings, match statistics, and your list of blocked players are stored on your device and are removed when you uninstall the App.</p>
 
 <h3>When you share</h3>
-<p>When you share an invite or a result, text or images containing details such as your nickname, room code, or score are copied to the clipboard and sent to the app you choose. The App reads the clipboard only when you tap a paste button.</p>
+<p>When you share an invite or a result, text or images containing details such as your nickname, room code, or score are copied to the clipboard and sent to the app you choose. The challenge link itself does not contain your nickname. The App reads the clipboard only when you tap a paste button.</p>
 
 <h2>2. Service providers and recipients</h2>
 <ul>
@@ -160,7 +167,8 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 
 <h2>3. How long we keep it</h2>
 <ul>
-<li>Nickname, identifier, leaderboard scores, and match records: kept while the leaderboard and online matches are in operation, and deleted when you ask.</li>
+<li>Nickname, identifier, leaderboard scores, and match records: kept while the leaderboard and online matches are in operation, and deleted when you delete them in the App or ask us to.</li>
+<li>Reports: cleared once they are older than 180 days, as later reports are processed.</li>
 <li>The value derived from your IP address: used only to block excessive requests. Records older than one day are cleared progressively as later requests are processed.</li>
 <li>Access logs of our server provider (Supabase): kept under Supabase's own policy.</li>
 <li>Information collected by AdMob: kept under Google's own policy.</li>
@@ -175,6 +183,10 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 </ul>
 
 <h2 id="delete-en">5. Request data deletion (One More Go)</h2>
+<h3>Delete in the App</h3>
+<p>Tap <strong>"Settings → Delete my online records"</strong> in the App. Leaderboard entries sent with this device's identifier are deleted from the server immediately, and your nickname and identifier are removed from online room records. A waiting room is closed, and a match in progress ends as a win for your opponent.</p>
+<h3>Request by email</h3>
+<p>If you have already uninstalled the App or changed devices, email us.</p>
 <ol>
 <li>Email <a href="mailto:jsahn@seolbitong.com?subject=One%20More%20Go%20data%20deletion%20request">jsahn@seolbitong.com</a> with the subject "One More Go data deletion request".</li>
 <li>Include your in-app nickname and either your leaderboard score and its date, or the date and time of an online match and your opponent's nickname. We use these to find your records and may ask for more if we cannot confirm them.</li>
