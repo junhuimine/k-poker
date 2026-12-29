@@ -37,6 +37,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <tr><td>닉네임 (처음에는 「타짜_1234」처럼 자동으로 정해지며, 직접 바꿀 수 있음)</td><td>랭킹 점수를 보낼 때, 온라인 대국 방을 만들거나 들어갈 때</td><td>랭킹, 열린 방 목록, 대국 상대 화면에 표시</td></tr>
 <tr><td>무작위 식별자 (앱이 기기에서 만든 임의의 값. 서버의 새 기록에는 이 값을 변환한 ID만 저장)</td><td>시작 화면이나 온라인 로비를 열 때, 점수를 보낼 때, 온라인 대국을 할 때</td><td>내 점수와 내 방을 구분하고 다른 사람의 도용을 막음</td></tr>
 <tr><td>점수, 도달한 스테이지, 게임 모드</td><td>로그라이크 모드나 오늘의 판이 끝나면 자동으로 (끄는 설정은 없음)</td><td>랭킹</td></tr>
+<tr><td>처음 써 보는 단계의 기록 (첫 판 시작, 첫 고/스톱, 첫 대국 종료, 두 번째 판 시작의 시각, 앱 버전, 설치마다 새로 만든 무작위 번호)</td><td>새로 설치한 뒤 각 일이 처음 생겼을 때 (「설정 → 익명 이용 통계」에서 끌 수 있음)</td><td>처음 하는 사람이 어디에서 그만두는지 파악해 게임을 고침. 랭킹 식별자·광고 ID와 연결하지 않음</td></tr>
 <tr><td>대국 진행 기록 (방 코드, 시각, 낸 패, 선택, 이모트, 승패, 접속 상태)</td><td>온라인 대국 중</td><td>상대와 같은 판을 이어 가고 승패를 정함</td></tr>
 <tr><td>신고 내용 (신고한 상대의 닉네임, 사유, 방 코드, 신고한 사람의 변환된 ID, 시각)</td><td>온라인에서 상대를 신고할 때</td><td>부적절한 닉네임과 행동을 확인하고 조치함. 다른 이용자에게 공개하지 않음</td></tr>
 <tr><td>IP 주소를 알아볼 수 없게 변환한 값 (요청 제한용 기록에는 원래 주소를 저장하지 않음)</td><td>위 기능을 쓸 때</td><td>지나치게 잦은 요청 차단</td></tr>
@@ -77,6 +78,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <ul>
 <li>닉네임, 식별자, 랭킹 점수, 대국 기록: 랭킹과 온라인 대국을 운영하는 동안 보관하며, 앱에서 직접 삭제하거나 삭제를 요청하면 지웁니다.</li>
 <li>신고 내용: 180일이 지나면 이후 신고를 처리하면서 지웁니다.</li>
+<li>처음 써 보는 단계의 기록: 180일이 지나면 이후 기록을 처리하면서 지웁니다. 「내 온라인 기록 삭제」를 누르면 바로 지웁니다.</li>
 <li>IP 주소를 변환한 값: 요청 차단에만 쓰며, 하루가 지난 기록은 이후 요청을 처리하면서 순차적으로 지웁니다.</li>
 <li>서버 제공사(Supabase)의 접속 기록: Supabase의 방침에 따라 보관됩니다.</li>
 <li>AdMob이 수집한 정보: Google의 방침에 따라 보관됩니다.</li>
@@ -129,6 +131,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <tr><td>Nickname (assigned automatically at first, such as "Tazza_1234"; you can change it)</td><td>When a leaderboard score is sent, and when you create or join an online room</td><td>Shown on the leaderboard, in the list of open rooms, and to your opponent</td></tr>
 <tr><td>Random identifier (a random value created on your device; new server records store only an ID derived from it)</td><td>When you open the title screen or online lobby, when a score is sent, and during online play</td><td>Identifies your scores and rooms and prevents impersonation</td></tr>
 <tr><td>Score, stage reached, and game mode</td><td>Automatically, when a roguelike run or Daily Deal ends (there is no setting to turn this off)</td><td>Leaderboard</td></tr>
+<tr><td>Early-play events (times of your first run, first Go/Stop choice, first finished round and second run, the app version, and a random number created per installation)</td><td>The first time each happens after a new installation (you can turn this off under "Settings → Anonymous stats")</td><td>To see where new players stop and improve the game. Not linked to your leaderboard identifier or advertising ID</td></tr>
 <tr><td>Match records (room code, timestamps, cards played, choices, emotes, result, connection status)</td><td>During online matches</td><td>Keeps both players on the same game and decides the result</td></tr>
 <tr><td>Reports (the reported nickname, reason, room code, the reporter's derived ID, and time)</td><td>When you report another player online</td><td>Used to review and act on inappropriate nicknames or behavior; not shown to other users</td></tr>
 <tr><td>A value derived from your IP address (the request-limit record does not store the original address)</td><td>When you use the features above</td><td>Blocks excessive requests</td></tr>
@@ -169,6 +172,7 @@ hr{margin:48px 0;border:0;border-top:1px solid #ddd}
 <ul>
 <li>Nickname, identifier, leaderboard scores, and match records: kept while the leaderboard and online matches are in operation, and deleted when you delete them in the App or ask us to.</li>
 <li>Reports: cleared once they are older than 180 days, as later reports are processed.</li>
+<li>Early-play events: cleared once they are older than 180 days, as later events are processed. "Delete my online records" removes them right away.</li>
 <li>The value derived from your IP address: used only to block excessive requests. Records older than one day are cleared progressively as later requests are processed.</li>
 <li>Access logs of our server provider (Supabase): kept under Supabase's own policy.</li>
 <li>Information collected by AdMob: kept under Google's own policy.</li>
